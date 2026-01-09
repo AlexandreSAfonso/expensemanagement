@@ -15,3 +15,9 @@ Help
 [start.spring.io](https://start.spring.io/)
 [containers for VScode container development](https://containers.dev/features)
 
+
+
+Video Indice
+
+Controler https://youtu.be/0V8OKTYNeU8?si=17WCMjy14hOxKJ0K&t=2280
+REST/MVC https://youtu.be/0V8OKTYNeU8?si=GUSgHYYZqbJdnib3&t=2497
