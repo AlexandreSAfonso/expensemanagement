@@ -1,0 +1,21 @@
+{
+    "name": "Spring Boot Estudo",
+    "build": {
+        "dockerfile": "Dockerfile"
+    },
+    "customizations": {
+        "vscode": {
+        "extensions": [
+            "vscjava.vscode-java-pack",
+            "vmware.vscode-spring-boot-dashboard",
+            "vscjava.vscode-spring-boot-extensionpack",
+            "vscjava.vscode-spring-initializr"
+        ],
+        "settings": {
+            "java.autobuild.enabled": true
+        }
+    }
+    },
+    "forwardPorts": [8080],
+    "remoteUser": "vscode"
+}
